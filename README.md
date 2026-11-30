@@ -11,7 +11,7 @@ python -m pip install matplotlib
 python option_pricer.py
 ```
 
-The script checks Black–Scholes put–call parity, prints a pricing comparison, and saves `monte_carlo_convergence.png` in the current folder. The pricing functions use Python’s standard library. Matplotlib is used for the chart.
+The script checks Black–Scholes put–call parity, prints a pricing comparison, and saves `option_price_convergence.png` beside `option_pricer.py`. The pricing functions use Python’s standard library. Matplotlib is used for the chart.
 
 ## Reproducible results
 
@@ -27,7 +27,9 @@ The Black–Scholes benchmarks are **$10.45058 for the call** and **$5.57353 for
 | 100,000 | $10.50678 | $0.04677 | $10.41512–$10.59844 | $5.57361 | $0.02741 | $5.51987–$5.62734 |
 | 1,000,000 | $10.42792 | $0.01470 | $10.39910–$10.45673 | $5.58292 | $0.00866 | $5.56594–$5.59989 |
 
-![Two panels show Monte Carlo call and put prices by path count, with approximate 95% confidence intervals and a dashed Black–Scholes benchmark in each panel](monte_carlo_convergence.png)
+![Two panels show Monte Carlo call and put prices by path count, with approximate 95% confidence intervals and a dashed Black–Scholes benchmark in each panel](option_price_convergence.png)
+
+[Open the full-size chart](option_price_convergence.png)
 
 ## What the comparison shows
 

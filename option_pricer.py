@@ -2,6 +2,7 @@
 import math
 import random
 import statistics
+from pathlib import Path
 
 def european_call_payoff(spot_at_expiry, strike_price):
     """Calculate the payoff of a European call option given the spot price and strike price."""
@@ -142,5 +143,6 @@ if __name__ == "__main__":
 
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.91), ncols=2, frameon=False)
-    fig.savefig("monte_carlo_convergence.png", dpi=180)
+    chart_path = Path(__file__).resolve().with_name("option_price_convergence.png")
+    fig.savefig(chart_path, dpi=180)
     plt.show()
